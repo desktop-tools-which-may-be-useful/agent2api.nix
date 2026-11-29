@@ -21,19 +21,19 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "agent2api-desktop";
-  version = "3.6.0";
+  version = "3.6.1";
 
   src = fetchFromGitHub {
     owner = "aimod-cc";
     repo = "Agent2API";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-Os3x7lCUOiQpkX19iSDVjQEHUl4aXR2ShryYf4jN4cw=";
+    hash = "sha256-R928t/L7AV5iyEv4p5EGGL3A5V0/AHik/s2wNeQOFTY=";
   };
 
   cargoRoot = "desktop-tauri/src-tauri";
   buildAndTestSubdir = "desktop-tauri/src-tauri";
 
-  cargoHash = "sha256-eea9C4PibOCyx9M3eN4w9ktV+UOh0F9BOwi10gZXh9g=";
+  cargoHash = "sha256-qG2TYtUZcRC6Rn7vtlHGsZZqLx2T9oqjce6vCAUb72c=";
 
   __structuredAttrs = true;
   strictDeps = true;
