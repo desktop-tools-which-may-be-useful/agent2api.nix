@@ -81,3 +81,8 @@ jobs:
           file_pattern: 'pkgs'
           commit_user_name: 'github-actions[bot]'
           commit_user_email: 'github-actions[bot]@users.noreply.github.com'
+          # commit_user_* only sets the committer. Without commit_author the
+          # action falls back to the actor who triggered the run (on schedule:
+          # the user who last edited this workflow file), leaking their
+          # identity into the author field. Pin it to the bot as well.
+          commit_author: 'github-actions[bot] <github-actions[bot]@users.noreply.github.com>'
